@@ -9,11 +9,31 @@ const router = createRouter({
       component: () => import('@/views/Home.vue'),
     },
     {
-      path: '/pito',
-      name: 'Pito',
-      component: () => import('@/views/Pito.vue'),
+      path: '/signin',
+      name: 'SignIn',
+      component: () => import('@/views/SignIn.vue'),
+    },
+    {
+      path: '/signup',
+      name: 'SignUp',
+      component: () => import('@/views/SignUp.vue'),
+    },
+    {
+      path: '/forgot-password',
+      name: 'ForgotPassword',
+      component: () => import('@/views/ForgotPassword.vue'),
     },
   ],
+})
+
+router.beforeEach((to, from) => {
+  const publicPages = ['/signin', '/signup', '/forgot-password']
+  const authRequired = !publicPages.includes(to.path)
+  const loggedIn = localStorage.getItem('user_session')
+
+  if (authRequired && !loggedIn) {
+    return '/signin'
+  }
 })
 
 export default router

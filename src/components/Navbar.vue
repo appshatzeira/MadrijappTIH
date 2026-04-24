@@ -1,7 +1,7 @@
 <template>
   <nav class="navbar bg-body-tertiary fixed-top">
     <div class="container-fluid">
-      <a class="navbar-brand" href="#">Offcanvas navbar</a>
+      <a class="navbar-brand" href="/">Madrijapp</a>
       <button
         class="navbar-toggler"
         type="button"
@@ -19,7 +19,7 @@
         aria-labelledby="offcanvasNavbarLabel"
       >
         <div class="offcanvas-header">
-          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Madrijapp</h5>
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menú</h5>
           <button
             type="button"
             class="btn-close"

@@ -8,7 +8,7 @@ onMounted(async () => {
   // Agregamos async
   try {
     // Esperamos a que la API responda con await
-    usuarios.value = await api.db('public').all()
+    usuarios.value = await api.db('jvrm').all()
   } catch (error) {
     console.error('Error cargando usuarios:', error)
   }
@@ -18,6 +18,5 @@ onMounted(async () => {
 <template>
   <div class="container">
     <h1>Usuarios</h1>
-    <p v-for="usuario in usuarios" :key="usuario.id">Hola, {{ usuario.nombre }}</p>
   </div>
 </template>
