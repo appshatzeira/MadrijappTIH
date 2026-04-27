@@ -146,7 +146,7 @@ export const auth = {
   // --- LOGOUT ---
   logout() {
     localStorage.removeItem('user_session')
-    window.location.href = '/login'
+    window.location.href = '/signin'
   },
 
   // --- RECUERDO DE PASSWORD (Simulado localmente) ---
