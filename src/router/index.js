@@ -1,3 +1,4 @@
+import Javerim from '@/views/Javerim.vue'
 import { createRouter, createWebHistory } from 'vue-router'
 
 const router = createRouter({
@@ -22,6 +23,11 @@ const router = createRouter({
       path: '/forgot-password',
       name: 'ForgotPassword',
       component: () => import('@/views/ForgotPassword.vue'),
+    },
+    {
+      path: '/javerim',
+      name: 'Javerim',
+      component: () => import('@/views/Javerim.vue'),
     },
   ],
 })
